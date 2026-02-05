@@ -1,0 +1,1 @@
+    return ['status' =, 'database' =, 'time' = H:i:s')];
